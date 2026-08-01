@@ -105,5 +105,5 @@ sqlite3 backend/data/code_review.db < database/seed.sql
   language extension on the frontend, and update the prompt in `promptTemplates.js`.
 
 ## Working Screenshots of the WebApp
-![](Working Screenshots/Screenshot1.png)
-![](Working Screenshots/Screenshot2.png)
+![](Working%20Screenshots/Screenshot1.png)
+![](Working%20Screenshots/Screenshot2.png)
